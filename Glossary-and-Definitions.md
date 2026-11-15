@@ -1,4 +1,4 @@
-To be filled out.
+Authors: Cameron Zell
 
 
 Definition markdown structure:
