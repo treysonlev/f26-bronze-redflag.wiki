@@ -10,6 +10,7 @@
 
 ## Processes
 
+- [Process Overview](https://github.com/treysonlev/f26-bronze-redflag/wiki/Process-%E2%80%90-Review-a-Flagged-Claim)
 - [[Analyzing a Webpage]]
 - [[Reviewing Analysis Results]]
 
