@@ -1,11 +1,21 @@
-**Authors:** Ayden Garcia
+**Author:** Ayden Garcia
 
-## Overview
+# Process Overview
 
-This workflow begins when a media consumer opens a webpage and checks RedFlag’s analysis. If RedFlag flags a claim, the user can read the explanation and open a source link if available. The user can then decide whether to investigate the claim further.
+The RedFlag workflow starts when a user opens a webpage. RedFlag analyzes the page text and displays the results in the extension popup.
 
-## Related Pages
+## 1. Open a Webpage
 
-- [[Interface - RedFlag Extension Popup]]
-- [[Task - Check a Webpage]]
-- [[Task - Review a Flag and Its Sources]]
+Navigate to the webpage you want RedFlag to analyze.
+
+## 2. Analyze the Page Text
+
+RedFlag checks text from the current webpage for claims that may need verification. See [[Analyzing a Webpage]].
+
+## 3. View the Analysis Results
+
+Open the [[RedFlag Extension Popup]] to see the analysis status and any flagged claims.
+
+## 4. Review a Flagged Claim
+
+Read the flagged claim and its explanation. If a source link is available, open it to investigate the claim further. See [[Reviewing Analysis Results]].
