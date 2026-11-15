@@ -1,5 +1,8 @@
-Authors: Cameron Zell
+**Authors:** Cameron Zell
 
+# Glossary
+
+# Definitions
 
 Definition markdown structure:
 
