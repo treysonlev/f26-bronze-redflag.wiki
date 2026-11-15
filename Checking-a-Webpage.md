@@ -6,5 +6,5 @@ The user opens a webpage with RedFlag enabled and checks the analysis status in 
 
 ## Related Pages
 
-- [[Interface - RedFlag Extension Popup]]
-- [[Task - Review a Flag and Its Sources]]
+- [[RedFlag Extension Popup]]
+- [Reviewing a Flagged Claim](https://github.com/treysonlev/f26-bronze-redflag/wiki/Task-%E2%80%90-Review-a-Flag-and-Its-Sources)
