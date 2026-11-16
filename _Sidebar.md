@@ -20,5 +20,6 @@
 
 ## Tasks
 
+- [[Installing RedFlag]]
 - [Checking a Webpage](https://github.com/treysonlev/f26-bronze-redflag/wiki/Checking-a-Webpage)
 - [Reviewing a Flagged Claim](https://github.com/treysonlev/f26-bronze-redflag/wiki/Task-%E2%80%90-Review-a-Flag-and-Its-Sources)
