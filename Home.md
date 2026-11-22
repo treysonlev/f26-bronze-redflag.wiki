@@ -17,7 +17,7 @@ This version is a demo prototype. See [[Limitations and Tips]] for what it does 
 
 # What is RedFlag for?
 
-False stories spread faster and farther than true ones [3]. Just over half of U.S. adults regularly get news from social media [4], and people often share false posts because they are not paying attention to accuracy [5]. Platform rewards reinforce that habit [6].
+False stories spread faster and farther than true ones. Just over half of U.S. adults regularly get news from social media, and people often share false posts because they are not paying attention to accuracy. Platform rewards reinforce that habit.
 
 RedFlag runs in the background while you browse, so you can check a claim in seconds without leaving the page. A flag means "verify this claim" and is not a final verdict.
 
