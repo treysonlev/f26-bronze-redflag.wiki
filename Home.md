@@ -25,4 +25,7 @@ See [[References]] for the sources.
 
 # How do I use it? 
 
-This is also to be filled out
+1. Install RedFlag: [[Installing RedFlag]].
+2. Browse normally. RedFlag checks each page automatically: [[Checking a Webpage]].
+3. Click an underlined claim, or the red **RedFlag** button, to read why it was flagged: [Reviewing a Flagged Claim](https://github.com/treysonlev/f26-bronze-redflag/wiki/Task-%E2%80%90-Review-a-Flag-and-Its-Sources).
+4. Use the RedFlag icon in the toolbar to turn RedFlag on or off, or scan again: [[RedFlag Extension Popup]].
