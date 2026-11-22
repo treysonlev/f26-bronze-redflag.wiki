@@ -6,7 +6,9 @@ The RedFlag workflow starts when a user opens a webpage. RedFlag analyzes the pa
 
 ## 1. Open a Webpage
 
-Navigate to the webpage you want RedFlag to analyze.
+Navigate to the webpage you want RedFlag to analyze. Protection must be on and the backend must be running. See [[Installing RedFlag]].
+
+![A news article open in the browser](images/process-open-webpage.png)
 
 ## 2. Analyze the Page Text
 
