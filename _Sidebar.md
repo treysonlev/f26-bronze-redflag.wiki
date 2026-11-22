@@ -7,6 +7,7 @@
 - [[Home]]
 - [[References]]
 - [[Glossary and Definitions]]
+- [[Limitations and Tips]]
 
 ## Processes
 
