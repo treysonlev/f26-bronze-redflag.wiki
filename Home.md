@@ -29,3 +29,12 @@ See [[References]] for the sources.
 2. Browse normally. RedFlag checks each page automatically: [[Checking a Webpage]].
 3. Click an underlined claim, or the red **RedFlag** button, to read why it was flagged: [Reviewing a Flagged Claim](https://github.com/treysonlev/f26-bronze-redflag/wiki/Task-%E2%80%90-Review-a-Flag-and-Its-Sources).
 4. Use the RedFlag icon in the toolbar to turn RedFlag on or off, or scan again: [[RedFlag Extension Popup]].
+
+# How do I use this wiki?
+
+The sidebar on the right is the Table of Contents. It has four sections:
+
+- **General:** this page, the references, the glossary, and limitations and tips.
+- **Processes:** how RedFlag works from start to finish.
+- **Interfaces:** the parts of RedFlag you see on screen.
+- **Tasks:** step-by-step instructions.
