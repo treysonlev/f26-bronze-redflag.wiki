@@ -4,7 +4,7 @@
 
 Once analysis finishes, the popup shows whether RedFlag flagged any claims. For a flagged result, the user can read the claim in the context of the webpage, review the explanation, and follow a source link when one is available.
 
-See [[Reviewing a Flagged Claim]] for the related user task.
+See [Reviewing a Flagged Claim](https://github.com/treysonlev/f26-bronze-redflag/wiki/Task-%E2%80%90-Review-a-Flag-and-Its-Sources) for the related user task.
 
 ## Steps
 
