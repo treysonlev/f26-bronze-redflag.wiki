@@ -1,4 +1,4 @@
-**Authr:** Trey Leverett
+**Author:** Trey Leverett
 
 # Scanning a Page Again
 
